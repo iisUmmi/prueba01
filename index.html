@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mi Prototipo Web</title>
+  <!-- Enlace a la hoja de estilos externa (Sesión 10) -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="form-container">
+    <h1 id="titulo">Formulario de contacto</h1>
+    <p id="mensaje">Completa tus datos para enviarnos una consulta.</p>
+
+    <form id="contactForm">
+      <div class="form-group">
+        <label for="nombres">Nombres completos</label>
+        <input type="text" id="nombres" class="input-field" placeholder="Ej. Juan Pérez" />
+      </div>
+
+      <div class="form-group">
+        <label for="celular">Celular</label>
+        <input type="text" id="celular" class="input-field" placeholder="Ej. 987654321" />
+      </div>
+
+      <button type="submit" class="btn-enviar">Enviar</button>
+    </form>
+  </main>
+
+  <!-- Carga de JavaScript al final del body para renderizar más rápido (Sesión 11) -->
+  <script src="script.js"></script>
+</body>
+</html>
